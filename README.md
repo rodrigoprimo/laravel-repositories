@@ -153,7 +153,7 @@ Throws when provided criteria has incorrect format at least in one criterion ins
   
 1. Create fork, checkout it  
 2. Develop locally as usual. **Code must follow [PSR-1](http://www.php-fig.org/psr/psr-1/), [PSR-2](http://www.php-fig.org/psr/psr-2/)** -  
-    run [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer) to ensure, that code follows style guides  
+    run [PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) to ensure, that code follows style guides  
 3. **Cover added functionality with unit tests** and run [PHPUnit](https://phpunit.de/) to make sure, that all tests pass  
 4. Update [README.md](README.md) to describe new or changed functionality  
 5. Add changes description to [CHANGES.md](CHANGES.md) file. Use [Semantic Versioning](https://semver.org/) convention to determine next version number.  
@@ -164,10 +164,10 @@ Throws when provided criteria has incorrect format at least in one criterion ins
 If you have [GNU Make](https://www.gnu.org/software/make/) installed, you can use following shortcuts:  
   
 * ```make cs``` (instead of ```php vendor/bin/phpcs```) -  
-    run static code analysis with [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer)  
+    run static code analysis with [PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer)  
     to check code style  
 * ```make csfix``` (instead of ```php vendor/bin/phpcbf```) -  
-    fix code style violations with [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer)  
+    fix code style violations with [PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer)  
     automatically, where possible (ex. PSR-2 code formatting violations)  
 * ```make test``` (instead of ```php vendor/bin/phpunit```) -  
     run tests with [PHPUnit](https://phpunit.de/)  
